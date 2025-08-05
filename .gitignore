@@ -1,0 +1,21 @@
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Coverage reports
+coverage/
+lcov.info
+
+# Broadcast logs (contains transaction data)
+broadcast/
